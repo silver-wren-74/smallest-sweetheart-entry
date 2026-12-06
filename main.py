@@ -1,7 +1,7 @@
 import json,re,glob
 W=lambda s:re.findall(r"[^\W_]+",s)
 N=lambda s:[w for w in W(s)if w!="I"and w[0].isupper()]
-f=glob.glob("/input/*.in")[0]
+f=sorted(glob.glob("/input/*.in"))[0]
 d=json.load(open(f,encoding="utf8"))
 m={w.lower()for w in W(d["message"])if len(w)>2}
 r=[]

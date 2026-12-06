@@ -1,10 +1,10 @@
 # Smallest Sweetheart, Under 16 KB
 
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
-[![main.py — 861 bytes](https://img.shields.io/badge/main.py-861%20bytes-green)](main.py)
+[![main.py — 869 bytes](https://img.shields.io/badge/main.py-869%20bytes-green)](main.py)
 [![Public tests — 10/10](https://img.shields.io/badge/public%20tests-10%2F10-brightgreen)](https://github.com/silver-wren-74/smallest-sweetheart-entry)
 
-One 861-byte Python 3.13 program that plays a warm, remembering companion.
+One 869-byte Python 3.13 program that plays a warm, remembering companion.
 It reads one conversation turn from `/input/<id>.in` and writes its reply to
 `/output/<id>.out`: it greets the user by name, answers in a word from the
 given mood's list, recalls the names from any earlier line the new message
